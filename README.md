@@ -19,18 +19,6 @@ The framework integrates antimicrobial resistance, virulence and stress-response
 
 The analytical scripts comprise manuscript-aligned implementations and adaptations of the original Python workflows, including R translations and statistical workflows. The study summary reports manuscript values; the example datasets are synthetic demonstrations.
 
-## Run examples
-
-Create an environment with `conda env create -f environment.yml` or install Python dependencies with `pip install -r requirements.txt`. The R statistical workflows use vegan, rcompanion and FSA. Enter the relevant script directory and use its local `example.csv`.
-
-```bash
-python species_blocked_models.py --input example.csv --outdir results
-```
-
-```bash
-Rscript integrated_pca.R example.csv results
-```
-
 ## Workflow
 
 See `provenance/script_manifest.csv` for the numbered methods and their origins; `provenance/original_inventory.csv` maps the 42 original scripts to the organized workflows. Steps 01–09 cover quality filtering, feature engineering, FBS and PCA. Steps 10–19 cover clinical source-label models, ablation, interpretation and calibration. Steps 20–21 cover source distribution distances. Steps 22–25 cover exploratory GMM components. Steps 26–30 cover concordance, statistics and exploratory networks. Steps 31–33 provide additional within-species models and figure generation.
