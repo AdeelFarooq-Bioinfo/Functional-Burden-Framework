@@ -1,0 +1,34 @@
+step,script,language,origin,description
+1,assembly_filter,py,Manuscript; new post-QC table filter,Filtering a precomputed assembly quality-control table.
+2,source_composition,R,Manuscript Figure 1; new,Source composition.
+3,functional_features,R,Manuscript; original burden script not supplied,Functional feature calculation from category counts.
+4,functional_burden,R,Manuscript equation; new R implementation,Functional burden.
+5,integrated_pca,R,03_pca_landscape.py; 03_pca_landscape_FIXED.py; manuscript,Integrated pca.
+6,richness_pca,R,03_pca_landscape.py; 03_pca_landscape_FIXED.py; manuscript,Richness pca.
+7,burden_distribution,R,Fig3_FBS_FI_PUB.py,Burden distribution.
+8,pca_landscape_panels,R,All nine Fig2_PCA* scripts,Integrated and richness PCA visualization.
+9,within_species_landscape,R,within_species_pca_panels.py; within_species_pca_panels_AUTO.py,Species subsets of pooled PCA coordinates.
+10,species_blocked_models,py,05_ml_species_blocked variants; 05B ROC PR; 02B species matched,Species-held-out models using repository defaults.
+11,in_distribution_models,py,Manuscript in-distribution comparator; reconstructed,In-distribution models using repository defaults.
+12,species_matched_models,py,05_ml_species_blocked variants; 05B ROC PR; 02B species matched,Species-matched models using repository defaults.
+13,source_blocked_models,py,18_external_validation_source_holdout_PUB.py,Held-out non-human sources paired with disjoint clinical subsets.
+14,domain_ablation,py,Manuscript domain ablation; new,Domain ablation.
+15,species_blocked_permutation,py,07_perm_importance_species_blocked_PUB*,Species blocked permutation.
+16,global_shap,py,16_shap_clinical_model_PUB.py,Held-out SHAP implementation.
+17,within_species_shap,py,07B variants (permutation); manuscript specifies XGBoost SHAP,Within-species XGBoost and SHAP.
+18,prediction_curves,R,05A_plot_species_blocked_curves.py; 05B ROC PR,Prediction curves.
+19,calibration_landscape,R,08_clinical_probability_landscape_PUB.py,Genome-ID-linked predictions and PCA coordinates.
+20,source_distances,py,"09,10,15 proximity scripts","Multivariate empirical W1, energy and centroid distances."
+21,source_bootstrap,py,"09,10,15 proximity scripts",Fixed-reference bootstrap distance analysis.
+22,gaussian_mixture,py,11_functional_states_gmm_PUB.py; AIC_BIC.py,Gaussian mixture.
+23,component_fingerprints,R,12_state_fingerprints_PUB.py; 14_state_atlas_builder_PUB.py,Component fingerprints.
+24,component_enrichment,R,13_state_source_enrichment_PUB.py,Cellwise normal approximation and Bonferroni adjustment.
+25,component_atlas,R,14_state_atlas_builder_PUB.py; Fig_GMM_colorbar_HQ.py,Component atlas.
+26,rank_concordance,R,07B variants; manuscript SHAP rank comparison,Rank concordance.
+27,nonparametric_source_tests,R,04_source_stats_plots_PUB.py; manuscript,Dunn comparisons with BH adjustment.
+28,permanova_dispersion,R,Manuscript statistical analysis; original R absent,PERMANOVA and multivariate dispersion.
+29,source_summary_plots,R,04_source_stats_plots_PUB.py; 04_source_stats_plots_PUB_upd.py,Source summary plots.
+30,graphical_lasso,py,17_graphical_lasso_RVS_network.py,Exploratory graphical LASSO network.
+31,within_species_models,py,Manuscript Figure 6; new,Within-species predictive modelling.
+32,model_performance_plots,R,05B_plot_fold_stability.py; 05C_baseline_vs_functional.py,Model performance summary visualization.
+33,gmm_information_criteria,R,AIC_BIC.py,GMM information criteria visualization.

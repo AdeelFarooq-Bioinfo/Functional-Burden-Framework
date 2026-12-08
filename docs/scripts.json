@@ -1,0 +1,233 @@
+[
+  {
+    "step": 1,
+    "script": "assembly_filter",
+    "language": "py",
+    "origin": "Manuscript; new post-QC table filter",
+    "description": "Filtering a precomputed assembly quality-control table."
+  },
+  {
+    "step": 2,
+    "script": "source_composition",
+    "language": "R",
+    "origin": "Manuscript Figure 1; new",
+    "description": "Source composition."
+  },
+  {
+    "step": 3,
+    "script": "functional_features",
+    "language": "R",
+    "origin": "Manuscript; original burden script not supplied",
+    "description": "Functional feature calculation from category counts."
+  },
+  {
+    "step": 4,
+    "script": "functional_burden",
+    "language": "R",
+    "origin": "Manuscript equation; new R implementation",
+    "description": "Functional burden."
+  },
+  {
+    "step": 5,
+    "script": "integrated_pca",
+    "language": "R",
+    "origin": "03_pca_landscape.py; 03_pca_landscape_FIXED.py; manuscript",
+    "description": "Integrated pca."
+  },
+  {
+    "step": 6,
+    "script": "richness_pca",
+    "language": "R",
+    "origin": "03_pca_landscape.py; 03_pca_landscape_FIXED.py; manuscript",
+    "description": "Richness pca."
+  },
+  {
+    "step": 7,
+    "script": "burden_distribution",
+    "language": "R",
+    "origin": "Fig3_FBS_FI_PUB.py",
+    "description": "Burden distribution."
+  },
+  {
+    "step": 8,
+    "script": "pca_landscape_panels",
+    "language": "R",
+    "origin": "All nine Fig2_PCA* scripts",
+    "description": "Integrated and richness PCA visualization."
+  },
+  {
+    "step": 9,
+    "script": "within_species_landscape",
+    "language": "R",
+    "origin": "within_species_pca_panels.py; within_species_pca_panels_AUTO.py",
+    "description": "Species subsets of pooled PCA coordinates."
+  },
+  {
+    "step": 10,
+    "script": "species_blocked_models",
+    "language": "py",
+    "origin": "05_ml_species_blocked variants; 05B ROC PR; 02B species matched",
+    "description": "Species-held-out models using repository defaults."
+  },
+  {
+    "step": 11,
+    "script": "in_distribution_models",
+    "language": "py",
+    "origin": "Manuscript in-distribution comparator; reconstructed",
+    "description": "In-distribution models using repository defaults."
+  },
+  {
+    "step": 12,
+    "script": "species_matched_models",
+    "language": "py",
+    "origin": "05_ml_species_blocked variants; 05B ROC PR; 02B species matched",
+    "description": "Species-matched models using repository defaults."
+  },
+  {
+    "step": 13,
+    "script": "source_blocked_models",
+    "language": "py",
+    "origin": "18_external_validation_source_holdout_PUB.py",
+    "description": "Held-out non-human sources paired with disjoint clinical subsets."
+  },
+  {
+    "step": 14,
+    "script": "domain_ablation",
+    "language": "py",
+    "origin": "Manuscript domain ablation; new",
+    "description": "Domain ablation."
+  },
+  {
+    "step": 15,
+    "script": "species_blocked_permutation",
+    "language": "py",
+    "origin": "07_perm_importance_species_blocked_PUB*",
+    "description": "Species blocked permutation."
+  },
+  {
+    "step": 16,
+    "script": "global_shap",
+    "language": "py",
+    "origin": "16_shap_clinical_model_PUB.py",
+    "description": "Held-out SHAP implementation."
+  },
+  {
+    "step": 17,
+    "script": "within_species_shap",
+    "language": "py",
+    "origin": "07B variants (permutation); manuscript specifies XGBoost SHAP",
+    "description": "Within-species XGBoost and SHAP."
+  },
+  {
+    "step": 18,
+    "script": "prediction_curves",
+    "language": "R",
+    "origin": "05A_plot_species_blocked_curves.py; 05B ROC PR",
+    "description": "Prediction curves."
+  },
+  {
+    "step": 19,
+    "script": "calibration_landscape",
+    "language": "R",
+    "origin": "08_clinical_probability_landscape_PUB.py",
+    "description": "Genome-ID-linked predictions and PCA coordinates."
+  },
+  {
+    "step": 20,
+    "script": "source_distances",
+    "language": "py",
+    "origin": "09,10,15 proximity scripts",
+    "description": "Multivariate empirical W1, energy and centroid distances."
+  },
+  {
+    "step": 21,
+    "script": "source_bootstrap",
+    "language": "py",
+    "origin": "09,10,15 proximity scripts",
+    "description": "Fixed-reference bootstrap distance analysis."
+  },
+  {
+    "step": 22,
+    "script": "gaussian_mixture",
+    "language": "py",
+    "origin": "11_functional_states_gmm_PUB.py; AIC_BIC.py",
+    "description": "Gaussian mixture."
+  },
+  {
+    "step": 23,
+    "script": "component_fingerprints",
+    "language": "R",
+    "origin": "12_state_fingerprints_PUB.py; 14_state_atlas_builder_PUB.py",
+    "description": "Component fingerprints."
+  },
+  {
+    "step": 24,
+    "script": "component_enrichment",
+    "language": "R",
+    "origin": "13_state_source_enrichment_PUB.py",
+    "description": "Cellwise normal approximation and Bonferroni adjustment."
+  },
+  {
+    "step": 25,
+    "script": "component_atlas",
+    "language": "R",
+    "origin": "14_state_atlas_builder_PUB.py; Fig_GMM_colorbar_HQ.py",
+    "description": "Component atlas."
+  },
+  {
+    "step": 26,
+    "script": "rank_concordance",
+    "language": "R",
+    "origin": "07B variants; manuscript SHAP rank comparison",
+    "description": "Rank concordance."
+  },
+  {
+    "step": 27,
+    "script": "nonparametric_source_tests",
+    "language": "R",
+    "origin": "04_source_stats_plots_PUB.py; manuscript",
+    "description": "Dunn comparisons with BH adjustment."
+  },
+  {
+    "step": 28,
+    "script": "permanova_dispersion",
+    "language": "R",
+    "origin": "Manuscript statistical analysis; original R absent",
+    "description": "PERMANOVA and multivariate dispersion."
+  },
+  {
+    "step": 29,
+    "script": "source_summary_plots",
+    "language": "R",
+    "origin": "04_source_stats_plots_PUB.py; 04_source_stats_plots_PUB_upd.py",
+    "description": "Source summary plots."
+  },
+  {
+    "step": 30,
+    "script": "graphical_lasso",
+    "language": "py",
+    "origin": "17_graphical_lasso_RVS_network.py",
+    "description": "Exploratory graphical LASSO network."
+  },
+  {
+    "step": 31,
+    "script": "within_species_models",
+    "language": "py",
+    "origin": "Manuscript Figure 6; new",
+    "description": "Within-species predictive modelling."
+  },
+  {
+    "step": 32,
+    "script": "model_performance_plots",
+    "language": "R",
+    "origin": "05B_plot_fold_stability.py; 05C_baseline_vs_functional.py",
+    "description": "Model performance summary visualization."
+  },
+  {
+    "step": 33,
+    "script": "gmm_information_criteria",
+    "language": "R",
+    "origin": "AIC_BIC.py",
+    "description": "GMM information criteria visualization."
+  }
+]

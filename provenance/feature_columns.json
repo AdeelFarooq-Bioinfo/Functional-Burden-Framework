@@ -1,0 +1,60 @@
+{
+  "integrated": [
+    "R_total",
+    "R_richness",
+    "R_shannon",
+    "R_density_per_Mb",
+    "V_total",
+    "V_richness",
+    "V_shannon",
+    "V_density_per_Mb",
+    "S_total",
+    "S_richness",
+    "S_shannon",
+    "S_density_per_Mb",
+    "log_Length",
+    "N50",
+    "Contigs",
+    "FI"
+  ],
+  "ablation": [
+    "R_total",
+    "R_richness",
+    "R_density_per_Mb",
+    "R_richness_per_Mb",
+    "V_total",
+    "V_richness",
+    "V_density_per_Mb",
+    "V_richness_per_Mb",
+    "S_total",
+    "S_richness",
+    "S_density_per_Mb",
+    "S_richness_per_Mb"
+  ],
+  "categories": {
+    "R": [
+      "Beta-lactam",
+      "Tetracycline",
+      "Aminoglycoside",
+      "Sulfonamide",
+      "Phenicol",
+      "ARG_others"
+    ],
+    "V": [
+      "vf_iron_acquisition",
+      "vf_adhesion",
+      "vf_invasion_intracellular",
+      "vf_toxins",
+      "vf_capsule_lps",
+      "vf_others"
+    ],
+    "S": [
+      "Metal_detox",
+      "Heat_shock",
+      "Oxidative_stress",
+      "Acid_stress",
+      "Osmotic_stress",
+      "Stress_others"
+    ]
+  }
+}

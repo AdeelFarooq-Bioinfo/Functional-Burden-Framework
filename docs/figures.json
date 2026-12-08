@@ -1,0 +1,56 @@
+[
+  {
+    "id": "figure-1",
+    "title": "Figure 1",
+    "caption": "Figure 1. Composition and ecological structure of the functional burden landscape dataset. (A) Total number of genomes analyzed per species, including Escherichia coli, Listeria monocytogenes, and Salmonella enterica. (B) Distribution of genomes across sources of isolation, showing a dominance of human and food-associated samples alongside substantial representation from animal, environmental, and water-associated source categories. (C) Species composition stratified by isolation source, with sources grouped into animal, environmental, food-chain, human, and built-environment categories. Pie charts indicate the relative proportion of each species within each isolation-source category.",
+    "file": "figures/figure-1.emf"
+  },
+  {
+    "id": "figure-2",
+    "title": "Figure 2",
+    "caption": "Figure 2. Global distribution and ecological structure of functional burden across bacterial genomes. (A) Distribution of the Functional Burden Score (FBS) across all genomes. The dashed vertical line indicates the global mean FBS. (B) PCA projection of the functional feature space revealing a continuous gradient of increasing functional burden aligned primarily along PC1. (C) Relationship between genome fragmentation (Fragmentation Index; contigs/Mb) and FBS. Highly contiguous assemblies spanned the full FBS range, whereas heavily fragmented assemblies were less frequently observed at the upper end of the FBS distribution. (D) PCA projection of the functional feature space colored by isolation source, showing partial ecological structuring with substantial overlap. ",
+    "file": "figures/figure-2.emf"
+  },
+  {
+    "id": "figure-3",
+    "title": "Figure 3",
+    "caption": "Figure 3. Functional genomic prediction of human clinical versus non-human source classification under taxon aware and ecological validation frameworks. (A) Mean receiver operating characteristic (ROC) curve across the three species-held-out GroupKFold evaluations, with one taxon excluded from training and evaluated as the independent test set in each fold. The shaded region indicates ±1 SD across the interpolated fold-specific ROC curves; the area under the mean ROC curve was 0.803. (B) Receiver operating characteristic curve calculated after concatenating the out-of-fold predictions from all three species-held-out evaluations into a single pooled prediction set; the pooled AUROC was 0.692. (C) Precision recall performance calculated from the pooled species-blocked out of fold predictions; AP = 0.593, and the dashed horizontal line indicates the no skill baseline corresponding to the prevalence of human clinical records in the same evaluated prediction set. (D) Calibration of the pooled species-blocked out of fold predictions, comparing mean predicted probabilities with observed proportions of human clinical records across probability bins. (E) Fold specific AUROC, average precision, and F1 score across the three species held-out evaluations. Each point represents one held-out species; F1 was calculated using a probability threshold of 0.5. Generalizability across source categories assessed using source hold out validation, where entire source categories were excluded during training and used for testing, with corresponding ROC and precision recall curves shown in (F) and (G), respectively. In-distribution performance, where training and test sets shared similar species and source composition, shown using ROC and precision recall curves in (H) and (I), respectively. (J) Global feature importance derived from SHAP analysis, showing the mean absolute contribution of individual functional features to model predictions.",
+    "file": "figures/figure-3.emf"
+  },
+  {
+    "id": "figure-4",
+    "title": "Figure 4",
+    "caption": "Figure 4. Functional similarity of source distributions to the human clinical reference in integrated functional space. (A) Comparison of observed human clinical source frequency and mean model predicted probability of human clinical source classification across major isolation sources. (B) Projection of genomes onto the first two principal components of the functional feature space, colored by predicted probability of human clinical source classification. (C) Wasserstein distance between each non-human source distribution and the human clinical reference distribution in PCA space; lower values indicate greater functional similarity. Error bars indicate bootstrap 95% confidence intervals. (D) Energy distance between each source distribution and the human clinical reference distribution in PCA space, with lower values indicating greater distributional similarity. (E) Euclidean centroid displacement between each source distribution and the human clinical reference, measuring separation between their mean PCA coordinates. (F) Bootstrap energy distance to the human clinical reference, shown as the mean ± 95% confidence interval across resampled source distributions.",
+    "file": "figures/figure-4.emf"
+  },
+  {
+    "id": "figure-5",
+    "title": "Figure 5",
+    "caption": "Figure 5. Exploratory Gaussian mixture partition of the functional landscape. (A) Akaike Information Criterion (AIC) and Bayesian Information Criterion (BIC) across Gaussian mixture models with k = 2 to 12 components. Both criteria decreased across the evaluated range without a clear internal optimum; k = 12 was retained as an exploratory highresolution representation for downstream characterization. (B) Functional state atlas projected onto the first two principal components of the functional feature space, with genomes colored by GMM-assigned state. (C) Functional fingerprints of each state, shown as z-scored mean values across virulence, antimicrobial resistance, stress-response, and composite burden metrics. (D) Enrichment of functional states across major isolation sources, highlighting state-specific associations with human, food, animal, and environmental source categories (E) Global permutation importance of functional features for association with human clinical isolates, quantified as the mean decrease in AUROC upon feature permutation and grouped by virulence modules, ARG classes, and stress-response modules. (F) Distribution of genome counts across functional states, illustrating substantial heterogeneity in state prevalence.",
+    "file": "figures/figure-5.emf"
+  },
+  {
+    "id": "figure-6",
+    "title": "Figure 6",
+    "caption": "Figure 6. Species-specific prediction, functional feature importance, source proximity, and functional-domain integration associated with human clinical source classification. (A–C) Receiver operating characteristic (ROC) curves for within-species prediction models trained separately for Salmonella enterica (A), Escherichia coli (B), and Listeria monocytogenes (C). Solid lines represent mean ROC curves across cross-validation folds, with shaded regions indicating ±1 standard deviation. Mean AUROC values were 0.915 for S. enterica, 0.948 for E. coli, and 0.908 for L. monocytogenes. (D) SHAP feature importance summarizing the mean absolute contribution of functional and genome-architecture features across the within-species models. (E) Species-specific functional distance of major non-human source categories from the human clinical reference for E. coli, L. monocytogenes, and S. enterica. Bubble size and color represent the magnitude of functional distance, with smaller values indicating greater similarity to the human clinical reference. (F) Functional-domain ablation under species-blocked validation. Models were evaluated using resistance-, virulence-, or stress-response features individually; all pairwise functional-domain combinations; or the complete three-domain feature set. Colored points represent AUROC for each independently held-out species, black diamonds indicate the mean across the three held-out-species evaluations, and error bars indicate ±1 SD. (G) Change in AUROC (ΔAUROC) relative to the complete resistance–virulence–stress model for each held-out species. Values below zero indicate reduced discriminatory performance relative to the complete three-domain model.",
+    "file": "figures/figure-6.emf"
+  },
+  {
+    "id": "figure-s1",
+    "title": "Figure S1 — Functional-domain richness PCA",
+    "caption": "Supplementary figure from the associated manuscript.",
+    "file": "figures/figure-s1.emf"
+  },
+  {
+    "id": "figure-s2",
+    "title": "Figure S2 — Species-specific importance",
+    "caption": "Supplementary figure from the associated manuscript.",
+    "file": "figures/figure-s2.emf"
+  },
+  {
+    "id": "figure-s3",
+    "title": "Figure S3 — Domain-ablation AUROC matrix",
+    "caption": "Supplementary figure from the associated manuscript.",
+    "file": "figures/figure-s3.emf"
+  }
+]

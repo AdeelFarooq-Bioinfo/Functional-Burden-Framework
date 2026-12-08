@@ -1,0 +1,68 @@
+{
+  "species": [
+    {
+      "name": "Salmonella enterica",
+      "n": 25553
+    },
+    {
+      "name": "Listeria monocytogenes",
+      "n": 22636
+    },
+    {
+      "name": "Escherichia coli",
+      "n": 18915
+    }
+  ],
+  "sources": [
+    {
+      "name": "Human/Clinical",
+      "n": 17225
+    },
+    {
+      "name": "Raw food",
+      "n": 8639
+    },
+    {
+      "name": "Poultry",
+      "n": 7991
+    },
+    {
+      "name": "Processed food",
+      "n": 7352
+    },
+    {
+      "name": "Livestock",
+      "n": 6985
+    },
+    {
+      "name": "All remaining sources",
+      "n": 18912
+    }
+  ],
+  "metrics": [
+    {
+      "name": "Mean held-out-species AUROC",
+      "value": 0.776
+    },
+    {
+      "name": "Area under mean ROC curve",
+      "value": 0.803
+    },
+    {
+      "name": "Pooled out-of-fold AUROC",
+      "value": 0.692
+    },
+    {
+      "name": "Source-blocked AUROC",
+      "value": 0.705
+    },
+    {
+      "name": "In-distribution AUROC",
+      "value": 0.993
+    },
+    {
+      "name": "All-domain ablation AUROC",
+      "value": 0.811
+    }
+  ]
+}

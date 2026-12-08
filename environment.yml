@@ -1,0 +1,18 @@
+name: functional-burden
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - shap
+  - xgboost
+  - lightgbm
+  - pot
+  - r-base
+  - r-vegan
+  - r-rcompanion
+  - r-fsa

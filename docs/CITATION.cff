@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript when using this repository."
+title: "Functional Burden Framework"
+type: software
+authors:
+  - family-names: Farooq
+    given-names: Adeel
+    affiliation: University of Guelph
+  - family-names: LaPointe
+    given-names: Gisèle
+    affiliation: University of Guelph
+preferred-citation:
+  type: manuscript
+  title: "A Functional Burden Framework for Comparative Genomic Profiling Across One Health Source Categories"
+  authors:
+    - family-names: Farooq
+      given-names: Adeel
+    - family-names: LaPointe
+      given-names: Gisèle
+  institution:
+    name: University of Guelph
